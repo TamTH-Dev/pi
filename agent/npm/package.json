@@ -1,0 +1,10 @@
+{
+  "name": "pi-extensions",
+  "private": true,
+  "dependencies": {
+    "@juicesharp/rpiv-ask-user-question": "^1.16.1",
+    "@juicesharp/rpiv-i18n": "^1.16.1",
+    "@plannotator/pi-extension": "^0.19.24",
+    "pi-web-access": "^0.10.7"
+  }
+}

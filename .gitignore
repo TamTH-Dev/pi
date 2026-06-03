@@ -1,0 +1,5 @@
+memory
+
+agent/auth.json
+agent/npm/node_modules/
+agent/sessions/

@@ -1,0 +1,13 @@
+{
+  "defaultModel": "deepseek-v4-pro",
+  "defaultProvider": "opencode-go",
+  "defaultThinkingLevel": "high",
+  "lastChangelogVersion": "0.78.0",
+  "packages": [
+    "npm:pi-web-access",
+    "npm:@juicesharp/rpiv-ask-user-question",
+    "npm:@juicesharp/rpiv-i18n",
+    "npm:@plannotator/pi-extension"
+  ],
+  "theme": "dark"
+}
